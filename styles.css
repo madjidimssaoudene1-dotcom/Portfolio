@@ -1,3 +1,37 @@
-nav {
-    display: flex
+.navbar {
+    display: flex;gap: 2rem;background-color: aquamarine;
+}
+
+.navbar > ul {
+    display: flex;justify-content: center;align-items: center;gap: 2rem;list-style: none;
+}
+
+body {
+     font-family: "Roboto",sans-serif;
+}
+
+.my-work {
+    background-color: cyan;border-radius: 20px;
+}
+
+h2 {
+    margin-left: 20px;background-color: yellow;text-decoration: underline;
+}
+
+h1 {
+    font-size: 80px;background-color:turquoise;color: darkblue;text-align: center;
+}
+
+h1 {
+    transition:
+    font-size 0.3s ease-out,
+    color 0.3s ease-out;
+}
+
+h1:hover {
+    color: brown;font-size: 2.5rem;
+}
+
+footer {
+    background-color: cyan;
 }
